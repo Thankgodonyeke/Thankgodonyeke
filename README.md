@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm ThankGod 👋
 
-<!--
-**Thankgodonyeke/Thankgodonyeke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Excel | SQL | Python
 
-Here are some ideas to get you started:
+Welcome to my GitHub portfolio!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Data Analyst passionate about using data to understand problems, identify patterns, and generate meaningful insights that support better decision-making.
+
+I'm developing my analytical skills through hands-on projects and continuous learning.
+
+### 🛠️ Technical Skills
+
+- **Microsoft Excel:** Data Cleaning, PivotTables, Dashboards and Data Visualization.
+- **Python:** Pandas, Matplotlib and Exploratory Data Analysis.
+- **SQL:** Database querying and data retrieval.
+
+### 📊 Featured Projects
+
+**1. Retail Sales Performance Analysis (Python)**
+
+Analyzed retail sales data to compare revenue and quantity sold across product categories.
+
+**2. Sales Performance Dashboard (Excel)**
+
+Built an interactive dashboard featuring KPIs, charts and slicers to explore business performance.
+
+### 📚 Currently Learning
+
+- Improving my Python data analysis skills.
+- Practicing SQL queries.
+- Building practical data analytics projects.
+
+### 🎯 Career Goal
+
+Seeking entry-level Data Analyst opportunities, internships and opportunities to contribute to real-world data projects.
+
+### 🤝 Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/thankgod-mmesoma/) | [GitHub](https://github.com/Thankgodonyeke)
